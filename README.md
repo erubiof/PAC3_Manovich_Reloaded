@@ -46,8 +46,8 @@ En definitiva, *Alan Wake* és un exemple especialment representatiu de la hibri
 
 ---
 
-# Conclusions
+# 3. Conclusions
 
 ---
 
-# Bibliografia
+# 4. Bibliografia
