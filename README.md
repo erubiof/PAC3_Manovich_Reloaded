@@ -18,8 +18,8 @@ Assaig sobre dos casos d'hibridació a partir de Lev Manovich
 <p align="justify">Per exemple, la pel·lícula es pren la llibertat de representar els personatges de dues formes diferents. D'una banda, tenim la visió plantejada pel cinema tradicional, que ens presenta els personatges interpretats per actors reals que segueixen un guió en escenaris reals o d'atrezzo, amb un tractament d'il·luminació determinat i utilitzant totes les eines expressives del cinema, com ara els plans o les el·lipsis. De l'altra, tenim la visió plantejada per l'animació de Gerald Scarfe, en què aquests mateixos personatges són representats d'una forma completament diferent, adquirint un aspecte surrealista molt basat en un simbolisme que pretén expressar la perspectiva del protagonista: com es veu a si mateix, com veu els altres i com percep el món.</p>
 
 <p align="center">
-  <img src="1*MknSYKNFUcaBPVc_W1pNcQ.jpg" height="300">
-  <img src="hht8pInVTLJ1sp11RoLuBTtiV41.jpg" height="300">
+  <img src="1*MknSYKNFUcaBPVc_W1pNcQ.jpg" width="49%" height="300">
+  <img src="hht8pInVTLJ1sp11RoLuBTtiV41.jpg" width="49%" height="300">
 </p>
 
 <p align="justify">Això permet una llibertat expressiva brutal i obliga l'espectador a reinterpretar la seva pròpia percepció mitjançant un exercici d'empatia amb el protagonista. És, en aquest sentit, una experiència que ens obliga a adoptar una perspectiva alternativa d'un món que se'ns presenta d'una manera, però que és percebut d'una altra de radicalment diferent, més emocional, psicodèlica i freqüentment inquietant.</p>
