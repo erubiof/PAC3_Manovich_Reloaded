@@ -11,11 +11,11 @@ Assaig sobre dos casos d'hibridació a partir de Lev Manovich
 ---
 
 # 1. Pink Floyd: The Wall | la hibridació entre música, cinema, animació i literatura
-*The Wall* barreja música amb animació i cinema tradicional. Si tenim en compte, també, el llançament original del disc, en tractar-se d'un àlbum conceptual que explica una història, també hauríem de parlar de literatura. Igualment, hauríem de tenir en compte les il·lustracions que acompanyen el llibret en què es presenten les lletres de les cançons. Com que no es tracta simplement d'un recull de diferents mitjans, sinó que els seus llenguatges es recombinen entre ells per donar lloc a una altra cosa, ens trobem davant d'un cas d'hibridació.
+<p align="justify">*The Wall* barreja música amb animació i cinema tradicional. Si tenim en compte, també, el llançament original del disc, en tractar-se d'un àlbum conceptual que explica una història, també hauríem de parlar de literatura. Igualment, hauríem de tenir en compte les il·lustracions que acompanyen el llibret en què es presenten les lletres de les cançons. Com que no es tracta simplement d'un recull de diferents mitjans, sinó que els seus llenguatges es recombinen entre ells per donar lloc a una altra cosa, ens trobem davant d'un cas d'hibridació.
 
 ![Pink Floyd: The Wall](pink-floyd-the-wall.jpg)
 
-<p align="justify">Per exemple, la pel·lícula es pren la llibertat de representar els personatges de dues formes diferents. D'una banda, tenim la visió plantejada pel cinema tradicional, que ens presenta els personatges interpretats per actors reals que segueixen un guió en escenaris reals o d'atrezzo, amb un tractament d'il·luminació determinat i utilitzant totes les eines expressives del cinema, com ara els plans o les el·lipsis. De l'altra, tenim la visió plantejada per l'animació de Gerald Scarfe, en què aquests mateixos personatges són representats d'una forma completament diferent, adquirint un aspecte surrealista molt basat en un simbolisme que pretén expressar la perspectiva del protagonista: com es veu a si mateix, com veu els altres i com percep el món.</p>
+Per exemple, la pel·lícula es pren la llibertat de representar els personatges de dues formes diferents. D'una banda, tenim la visió plantejada pel cinema tradicional, que ens presenta els personatges interpretats per actors reals que segueixen un guió en escenaris reals o d'atrezzo, amb un tractament d'il·luminació determinat i utilitzant totes les eines expressives del cinema, com ara els plans o les el·lipsis. De l'altra, tenim la visió plantejada per l'animació de Gerald Scarfe, en què aquests mateixos personatges són representats d'una forma completament diferent, adquirint un aspecte surrealista molt basat en un simbolisme que pretén expressar la perspectiva del protagonista: com es veu a si mateix, com veu els altres i com percep el món.
 
 <p align="center">
   <img src="1*MknSYKNFUcaBPVc_W1pNcQ.jpg" height="300">
@@ -32,7 +32,7 @@ Aquesta relació entre els diferents mitjans ens porta a entendre que la hibrida
 
 La música transforma les imatges, les imatges donen significat a la música i l'animació ens ofereix una perspectiva que el cinema convencional, per si sol, difícilment podria transmetre de la mateixa manera.
 
-Per tant, *The Wall* esdevé una experiència que transcendeix les característiques individuals dels mitjans que la componen. El resultat no és simplement cinema amb música i animació, sinó un llenguatge audiovisual híbrid en què les diferents formes d'expressió es condicionen, es complementen i es transformen mútuament.
+Per tant, *The Wall* esdevé una experiència que transcendeix les característiques individuals dels mitjans que la componen. El resultat no és simplement cinema amb música i animació, sinó un llenguatge audiovisual híbrid en què les diferents formes d'expressió es condicionen, es complementen i es transformen mútuament.</p>
 
 ---
 
