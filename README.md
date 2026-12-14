@@ -49,6 +49,11 @@ Assaig sobre dos casos d'hibridació a partir de Lev Manovich
 
 <p align="justify">La música també té un paper fonamental en aquesta hibridació. La banda Poets of the Fall va compondre diverses peces per al videojoc sota la identitat fictícia d'Old Gods of Asgard, un grup musical que existeix també dins de l'univers narratiu d'Alan Wake. D'aquesta manera, la música deixa de ser un simple acompanyament sonor i es converteix en un element més de la ficció.</p>
 
+<p align="center">
+  <img src="maxresdefault.jpg" height="312">
+  <img src="poets-of-the-fall-old-gods-asgard-alan-wake-2-the-game-awards-1.jpg" height="312">
+</p>
+
 <p align="justify">La seva seqüela, Alan Wake 2, porta aquesta experimentació encara més lluny. El videojoc aprofundeix en la fusió entre cinema i interactivitat, incorpora seqüències d'imatge real amb els mateixos actors que donen vida als personatges dins del videojoc, directament projectades sobre els escenaris digitals d'aquest últim, fins i tot quan el jugador encara té el control del personatge, també crea un programa de televisió fictici, amb actors reals, i fins i tot introdueix números musicals que trenquen deliberadament les convencions i les expectatives que tenim sobre el videojoc.</p>
 
 <p align="justify">En definitiva, Alan Wake és un exemple especialment representatiu de la hibridació descrita per Lev Manovich. No es limita a reunir diferents mitjans en una mateixa obra, sinó que n'integra els llenguatges, les tècniques i les formes narratives fins a fer-los funcionar com una única experiència. El cinema, la televisió, la literatura, la música i el videojoc deixen de ser disciplines independents per esdevenir parts d'un mateix univers expressiu. És precisament aquesta integració, i no la simple suma de mitjans, allò que converteix Alan Wake en un cas tan interessant d'hibridació.</p>
