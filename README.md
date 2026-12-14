@@ -32,7 +32,7 @@ Assaig sobre dos casos d'hibridació a partir de Lev Manovich
 
 <p align="justify">La música transforma les imatges, les imatges donen significat a la música i l'animació ens ofereix una perspectiva que el cinema convencional, per si sol, difícilment podria transmetre de la mateixa manera.</p>
 
-<p align="justify">Per tant, *The Wall* esdevé una experiència que transcendeix les característiques individuals dels mitjans que la componen. El resultat no és simplement cinema amb música i animació, sinó un llenguatge audiovisual híbrid en què les diferents formes d'expressió es condicionen, es complementen i es transformen mútuament.</p>
+<p align="justify">Per tant, <e>The Wall</e> esdevé una experiència que transcendeix les característiques individuals dels mitjans que la componen. El resultat no és simplement cinema amb música i animació, sinó un llenguatge audiovisual híbrid en què les diferents formes d'expressió es condicionen, es complementen i es transformen mútuament.</p>
 
 ---
 
