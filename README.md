@@ -70,7 +70,7 @@ Assaig sobre dos casos d'hibridació a partir de Lev Manovich
 
 # 5. Ús de la intel·ligència artificial
 
-S'ha utilitzat ChatGPT com a eina de suport durant el desenvolupament d'aquesta activitat. S'ha usat principalment per a la revisió lingüística, la resolució de dubtes sobre l'ús de GitHub, sobre l'ús de Markdown, així com per la implementació d'HTML.
+S'ha utilitzat ChatGPT com a eina de suport durant el desenvolupament d'aquesta activitat. S'ha usat principalment per a la revisió lingüística, la creació de la portada, la resolució de dubtes sobre l'ús de GitHub, sobre l'ús de Markdown, així com per la implementació d'HTML.
 
 La selecció dels casos d'hibridació, l'anàlisi i les reflexions personals són crèdit de l'autor.
 
