@@ -16,13 +16,13 @@
 
 <p align="justify">L'obra combina música, animació i cinema tradicional, però, si tenim en compte també el llançament original del disc, hauríem d'incorporar-hi la dimensió literària pròpia de les lletres de les cançons, ja que ens trobem davant d'un àlbum conceptual que desenvolupa una història. Igualment, cal considerar les il·lustracions que acompanyen el llibret del disc, que contribueixen a construir-ne l'univers visual i simbòlic. Com que no es tracta simplement d'un recull de diferents mitjans, sinó que els seus llenguatges es recombinen entre ells, es complementen, es condicionen, i es transformen per donar lloc a una altra cosa, ens trobem davant d'un cas d'hibridació.</p>
 
-![Pink Floyd: The Wall](pink-floyd-the-wall.jpg)
+![Pink Floyd: The Wall](imatges/pink-floyd-the-wall.jpg)
 
 <p align="justify">Per exemple, la pel·lícula es pren la llibertat de representar els personatges de dues formes diferents. D'una banda, tenim la visió plantejada pel cinema tradicional, que ens presenta els personatges interpretats per actors reals que segueixen un guió en escenaris reals o d'atrezzo, amb un tractament d'il·luminació determinat i utilitzant totes les eines expressives del cinema, com ara els plans o les el·lipsis. De l'altra, tenim la visió plantejada per l'animació de Gerald Scarfe, en què aquests mateixos personatges són representats d'una forma completament diferent, adquirint un aspecte surrealista molt basat en un simbolisme que pretén expressar la perspectiva del protagonista: com es veu a si mateix, com veu els altres i com percep el món.</p>
 
 <p align="center">
-  <img src="1*MknSYKNFUcaBPVc_W1pNcQ.jpg" height="312">
-  <img src="hht8pInVTLJ1sp11RoLuBTtiV41.jpg" height="312">
+  <img src="imatges/1*MknSYKNFUcaBPVc_W1pNcQ.jpg" height="312">
+  <img src="imatges/hht8pInVTLJ1sp11RoLuBTtiV41.jpg" height="312">
 </p>
 
 <p align="justify">Això permet una llibertat expressiva brutal i obliga l'espectador a reinterpretar la seva pròpia percepció mitjançant un exercici d'empatia amb el protagonista. És, en aquest sentit, una experiència que ens obliga a adoptar una perspectiva alternativa d'un món que se'ns presenta d'una manera, però que és percebut d'una altra de radicalment diferent, més emocional, psicodèlica i freqüentment inquietant.</p>
@@ -43,7 +43,7 @@
 
 <p align="justify">És per aquest motiu que considero el videojoc una forma d'art total i un dels màxims exponents de la hibridació dels nous mitjans. Per il·lustrar aquesta idea amb un exemple concret, he optat per <strong>Alan Wake</strong>. Remedy Entertainment, el seu estudi desenvolupador, té una trajectòria marcada per la voluntat de fusionar el llenguatge interactiu dels videojocs amb els recursos narratius del cinema i de les sèries de televisió. <strong>Alan Wake</strong> i la seva seqüela representen, probablement, una de les expressions més madures d'aquesta voluntat.</p>
 
-![Alan Wake](Alan-Wake-2-102623-01-61e3532488044c51b9d0ea2ab6c369d6.jpg)
+![Alan Wake](imatges/Alan-Wake-2-102623-01-61e3532488044c51b9d0ea2ab6c369d6.jpg)
 
 <p align="justify">La premissa del joc és, en si mateixa, prou evocadora: Alan Wake és un escriptor de novel·les de misteri que acaba atrapat en un malson que sembla haver estat escrit per ell mateix. Al llarg de l'aventura, una veu en off en tercera persona, que correspon al mateix protagonista, guia el relat i contribueix a desdibuixar els límits entre narrador, personatge i antagonista. Durant el joc, Alan Wake troba pàgines d'un manuscrit que no recorda haver escrit, però que descriuen esdeveniments que han succeït o que encara han de succeir. D'aquesta manera, l'aventura es converteix en un diàleg constant entre tres nivells narratius: la història del videojoc, la història que el protagonista ha escrit i la història que el jugador contribueix a desenvolupar. Ens trobem, per tant, davant d'un exercici de metanarrativa especialment interessant.</p>
 
@@ -52,8 +52,8 @@
 <p align="justify">La música també té un paper fonamental en aquesta hibridació. La banda Poets of the Fall va compondre diverses peces per al videojoc sota la identitat fictícia d'Old Gods of Asgard, un grup musical que existeix també dins de l'univers narratiu d'<strong>Alan Wake</strong>. D'aquesta manera, la música deixa de ser un simple acompanyament sonor i es converteix en un element més de la ficció.</p>
 
 <p align="center">
-  <img src="maxresdefault.jpg" height="312">
-  <img src="poets-of-the-fall-old-gods-asgard-alan-wake-2-the-game-awards-1.jpg" height="312">
+  <img src="imatges/maxresdefault.jpg" height="312">
+  <img src="imatges/poets-of-the-fall-old-gods-asgard-alan-wake-2-the-game-awards-1.jpg" height="312">
 </p>
 
 <p align="justify">La seva seqüela, <strong>Alan Wake 2</strong>, porta aquesta experimentació encara més lluny. El videojoc aprofundeix en la fusió entre cinema i interactivitat, incorpora seqüències d'imatge real amb els mateixos actors que donen vida als personatges dins del videojoc, directament projectades sobre els escenaris digitals d'aquest últim, fins i tot quan el jugador encara té el control del personatge, també crea un programa de televisió fictici, amb actors reals, i fins i tot introdueix números musicals que trenquen deliberadament les convencions i les expectatives que tenim sobre el videojoc, i que actua com un mecanisme narratiu més.</p>
