@@ -10,7 +10,7 @@
 
 ### Pink Floyd: The Wall (1979 – 1982)
 #### La hibridació entre música, cinema, animació i literatura
-<p align="justify"><strong>The Wall</strong> barreja música amb animació i cinema tradicional. Si tenim en compte, també, el llançament original del disc, en tractar-se d'un àlbum conceptual que explica una història, també hauríem de parlar de literatura. Igualment, hauríem de tenir en compte les il·lustracions que acompanyen el llibret en què es presenten les lletres de les cançons. Com que no es tracta simplement d'un recull de diferents mitjans, sinó que els seus llenguatges es recombinen entre ells per donar lloc a una altra cosa, ens trobem davant d'un cas d'hibridació.</p>
+<p align="justify"><strong>The Wall</strong> és el viatge psicològic i emocional de Pink, un músic de rock que, degut al mur metafòric que ha construït al seu voltant a partir dels seus traumes, representants per maons, s'aïlla del món per protegir-se però, irremediablement, queda sol i atrapat amb els seus propis dimonis. Aquesta obra barreja música amb animació i cinema tradicional. Si tenim en compte, també, el llançament original del disc, en tractar-se d'un àlbum conceptual que explica una història, també hauríem de parlar de literatura. Igualment, hauríem de tenir en compte les il·lustracions que acompanyen el llibret en què es presenten les lletres de les cançons. Com que no es tracta simplement d'un recull de diferents mitjans, sinó que els seus llenguatges es recombinen entre ells per donar lloc a una altra cosa, ens trobem davant d'un cas d'hibridació.</p>
 
 ![Pink Floyd: The Wall](pink-floyd-the-wall.jpg)
 
