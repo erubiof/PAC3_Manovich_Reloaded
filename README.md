@@ -76,11 +76,8 @@
 
 <p align="justify">Són aquestes raons les que em porten a considerar aquestes dues obres dos grans exemples d'hibridació, que actúa com la ruptura entre la realitat, la representació de la realitat, i la ficció.</p>
 
----
-
 # Bibliografia
 - Manovich, Lev. (2013). **El software toma el mando**. Editorial UOC.
----
 
 # Ús de la intel·ligència artificial
 
