@@ -31,7 +31,7 @@
 
 <p align="justify">La música transforma les imatges, les imatges donen significat a la música i l'animació ens ofereix una perspectiva que el cinema convencional, per si sol, difícilment podria transmetre de la mateixa manera.</p>
 
-<p align="justify">Per tant, The Wall esdevé una experiència que transcendeix les característiques individuals dels mitjans que la componen. El resultat no és simplement cinema amb música i animació, sinó un llenguatge audiovisual híbrid en què les diferents formes d'expressió es condicionen, es complementen i es transformen mútuament.</p>
+<p align="justify">Per tant, <strong>The Wall</strong> esdevé una experiència que transcendeix les característiques individuals dels mitjans que la componen. El resultat no és simplement cinema amb música i animació, sinó un llenguatge audiovisual híbrid en què les diferents formes d'expressió es condicionen, es complementen i es transformen mútuament.</p>
 
 ---
 
@@ -39,7 +39,7 @@
 #### La hibridació entre videojoc, cine, televisió, animació, música i literatura
 <p align="justify">El videojoc és, en si mateix, un mitjà híbrid. Com el cinema, utilitza imatges en moviment per explicar una història i es val del so i de la música per generar immersió i provocar sensacions en l'espectador. També comparteix amb el setè art la construcció d'escenaris, el disseny del vestuari i la creació d'atmosferes mitjançant la il·luminació, les textures i la composició visual. L'element que el diferencia, però, és la interactivitat: la necessària intervenció de l'espectador, que esdevé jugador, en el desenvolupament de l'obra, així com la capacitat de resposta del propi disseny del videojoc davant les seves accions.</p>
 
-<p align="justify">És per aquest motiu que considero el videojoc una forma d'art total i un dels màxims exponents de la hibridació dels nous mitjans. Per il·lustrar aquesta idea amb un exemple concret, he optat per <strong>Alan Wake</strong>. Remedy Entertainment, el seu estudi desenvolupador, té una trajectòria marcada per la voluntat de fusionar el llenguatge interactiu dels videojocs amb els recursos narratius del cinema i de les sèries de televisió. Alan Wake i la seva seqüela representen, probablement, una de les expressions més madures d'aquesta voluntat.</p>
+<p align="justify">És per aquest motiu que considero el videojoc una forma d'art total i un dels màxims exponents de la hibridació dels nous mitjans. Per il·lustrar aquesta idea amb un exemple concret, he optat per <strong>Alan Wake</strong>. Remedy Entertainment, el seu estudi desenvolupador, té una trajectòria marcada per la voluntat de fusionar el llenguatge interactiu dels videojocs amb els recursos narratius del cinema i de les sèries de televisió. <strong>Alan Wake</strong> i la seva seqüela representen, probablement, una de les expressions més madures d'aquesta voluntat.</p>
 
 ![Alan Wake](Alan-Wake-2-102623-01-61e3532488044c51b9d0ea2ab6c369d6.jpg)
 
@@ -47,7 +47,7 @@
 
 <p align="justify">Però Remedy no es va conformar amb aquesta complexitat narrativa. L'estudi va estructurar el videojoc seguint els codis de les sèries de televisió: cada episodi disposa de la seva pròpia presentació, culmina amb un cliffhanger i incorpora fins i tot un recordatori dels esdeveniments anteriors, com si es tractés d'un capítol televisiu. A més, el joc inclou Night Springs, una sèrie de ficció de misteri i terror que el jugador pot descobrir a través dels televisors repartits pels escenaris al llarg de l'aventura. Es tracta d'un mitjà audiovisual integrat dins del mateix videojoc, que amplia l'univers fictici i introdueix una nova capa narrativa.</p>
 
-<p align="justify">La música també té un paper fonamental en aquesta hibridació. La banda Poets of the Fall va compondre diverses peces per al videojoc sota la identitat fictícia d'Old Gods of Asgard, un grup musical que existeix també dins de l'univers narratiu d'Alan Wake. D'aquesta manera, la música deixa de ser un simple acompanyament sonor i es converteix en un element més de la ficció.</p>
+<p align="justify">La música també té un paper fonamental en aquesta hibridació. La banda Poets of the Fall va compondre diverses peces per al videojoc sota la identitat fictícia d'Old Gods of Asgard, un grup musical que existeix també dins de l'univers narratiu d'<strong>Alan Wake</strong>. D'aquesta manera, la música deixa de ser un simple acompanyament sonor i es converteix en un element més de la ficció.</p>
 
 <p align="center">
   <img src="maxresdefault.jpg" height="312">
@@ -77,4 +77,4 @@ La selecció dels casos d'hibridació, l'anàlisi i les reflexions personals só
 OpenAI. (2026). ChatGPT. https://chatgpt.com/
 
 ---
-<p align="justify">Aquest assaig té finalitats exclusivament acadèmiques. Els drets d'autor i de propietat intel·lectual de les imatges, fotografies, il·lustracions i fotogrames reproduïts en aquest document, corresponents a Pink Floyd: The Wall, Alan Wake i Alan Wake II, pertanyen als seus respectius autors, artistes, titulars dels drets de propietat intel·lectual, productors i/o distribuïdors.</p>
+<p align="justify">Aquest assaig té finalitats exclusivament acadèmiques. Els drets d'autor i de propietat intel·lectual de les imatges, fotografies, il·lustracions i fotogrames reproduïts en aquest document, corresponents a <strong>Pink Floyd: The Wall</strong>, <strong>Alan Wake</strong> i <strong>Alan Wake II</strong>, pertanyen als seus respectius autors, artistes, titulars dels drets de propietat intel·lectual, productors i/o distribuïdors.</p>
