@@ -3,7 +3,7 @@
 
 **Assignatura:** Cultura Digital
 
-**Universitat Oberta de Catalunya**
+*per la* **Universitat Oberta de Catalunya**
 
 ---
 
