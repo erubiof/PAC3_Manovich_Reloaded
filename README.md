@@ -77,4 +77,4 @@ La selecció dels casos d'hibridació, l'anàlisi i les reflexions personals só
 OpenAI. (2026). ChatGPT. https://chatgpt.com/
 
 ---
-<p align="justify">Els drets d’autor i de propietat intel·lectual de les imatges, fotografies, il·lustracions i fotogrames reproduïts en aquest assaig, corresponents a Pink Floyd: The Wall, Alan Wake i Alan Wake II, pertanyen als seus respectius autors, artistes, titulars dels drets, productores i/o distribuïdores. La seva inclusió té una finalitat exclusivament acadèmica i d’anàlisi, sense cap intenció d’atribuir-se’n l’autoria ni els drets d’explotació.</p>
+<p align="justify">Aquest assaig té finalitats exclusivament acadèmiques. Els drets d'autor i de propietat intel·lectual de les imatges, fotografies, il·lustracions i fotogrames reproduïts en aquest document, corresponents a Pink Floyd: The Wall, Alan Wake i Alan Wake II, pertanyen als seus respectius autors, artistes, titulars dels drets de propietat intel·lectual, productors i/o distribuïdors.</p>
