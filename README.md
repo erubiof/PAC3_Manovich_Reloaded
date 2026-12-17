@@ -75,3 +75,6 @@ S'ha utilitzat ChatGPT com a eina de suport durant el desenvolupament d'aquesta 
 La selecció dels casos d'hibridació, l'anàlisi i les reflexions personals són crèdit de l'autor.
 
 OpenAI. (2026). ChatGPT. https://chatgpt.com/
+
+---
+<p align="justify">Els drets d’autor i de propietat intel·lectual de les imatges, fotografies, il·lustracions i fotogrames reproduïts en aquest assaig, corresponents a Pink Floyd: The Wall, Alan Wake i Alan Wake II, pertanyen als seus respectius autors, artistes, titulars dels drets, productores i/o distribuïdores. La seva inclusió té una finalitat exclusivament acadèmica i d’anàlisi, sense cap intenció d’atribuir-se’n l’autoria ni els drets d’explotació.</p>
