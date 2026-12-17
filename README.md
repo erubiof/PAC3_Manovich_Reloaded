@@ -1,7 +1,7 @@
 # PAC3_Manovich_Reloaded
 Assaig sobre dos casos d'hibridació a partir de Lev Manovich
 
-# Hibridació | Pink Floyd: The Wall i Alan Wake
+# Hibridació: The Wake | Pink Floyd: The Wall i Alan Wake
 **Autor:** Erik Noé Rubio Fontseca
 ---
 **Assignatura:** Cultura Digital
