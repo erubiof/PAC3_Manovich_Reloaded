@@ -62,6 +62,20 @@
 
 # Conclusions
 
+<p align="justify">Segons Manovich, la hibridació no consisteix únicament a combinar diferents mitjans, sinó a fusionar-ne els seus llenguatges, les seves tècniques, transcendint les limitacions pròpies de cadascun i assolint, així, noves capacitats expressives.</p>
+
+<p align="justify">En aquest assaig he analitzat, des d'una perspectiva subjectiva, dos casos en què mitjans com la música es combinen amb l'animació o fins i tot amb la interactivitat. Considero que he pogut demostrar com aquestes disciplines, aparentment tan diferents, dialoguen entre elles, alteren la naturalesa dels mitjans als quals pertanyen i potencien els seus recursos expressius, recolzant-se mútuament per superar les nostres expectatives i transmetre missatges molt potents.</p>
+
+<p align="justify">He volgut assenyalar com, a Pink Floyd: The Wall, l'animació assumeix un paper molt concret dins la pel·lícula i aprofita les seves capacitats expressives per transmetre una visió del món expressionista, surrealista i profundament simbòlica. Aquesta visió contrasta de manera contundent amb les seqüències d'imatge real, fent evident la diferència entre conèixer una persona i conèixer què passa al seu interior, entre contemplar el món i contemplar-ne la seva naturalesa.</p>
+
+<p align="justify">És inevitable adoptar una perspectiva filosòfica, perquè és precisament la hibridació present en aquesta obra la que fa possible construir un missatge tan potent sobre la naturalesa de la realitat.</p>
+
+<p align="justify">He volgut demostrar, també, com Alan Wake utilitza la hibridació per convidar el jugador a participar activament en aquest diàleg interdisciplinari. L'obra reconeix la presència del jugador i l'incorpora a la seva pròpia narrativa, fent-lo partícip de la construcció del relat i difuminant els límits entre la nostra realitat i les diferents realitats que planteja el joc.</p>
+
+<p align="justify">Remedy és especialista a plantejar universos en què la veritable naturalesa de la realitat roman oculta darrere de les històries que ens expliquen. Per fer-ho, recorre a tota mena de recursos metanarratius: petits fragments literaris, episodis de sèries de televisió, late-night shows protagonitzats per actors reals que semblen pertànyer a altres dimensions o, fins i tot, números musicals que ens permeten endinsar-nos en l'estat mental dels personatges. D'aquesta manera, el joc transcendeix els límits del llenguatge propi del videojoc i incorpora altres formes d'expressió que enriqueixen la narrativa i transformen la nostra manera d'experimentar-la.</p>
+
+<p align="justify">Són aquestes raons les que em porten a considerar aquestes dues obres dos grans exemples d'hibridació.</p>
+
 ---
 
 # Bibliografia
