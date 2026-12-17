@@ -33,8 +33,6 @@
 
 <p align="justify">Per tant, <strong>The Wall</strong> esdevé una experiència que transcendeix les característiques individuals dels mitjans que la componen. El resultat no és simplement cinema amb música i animació, sinó un llenguatge audiovisual híbrid en què les diferents formes d'expressió es condicionen, es complementen i es transformen mútuament.</p>
 
----
-
 ### Alan Wake (2010 – 2023)
 #### La hibridació entre videojoc, cine, televisió, animació, música i literatura
 <p align="justify">El videojoc és, en si mateix, un mitjà híbrid. Com el cinema, utilitza imatges en moviment per explicar una història i es val del so i de la música per generar immersió i provocar sensacions en l'espectador. També comparteix amb el setè art la construcció d'escenaris, el disseny del vestuari i la creació d'atmosferes mitjançant la il·luminació, les textures i la composició visual. L'element que el diferencia, però, és la interactivitat: la necessària intervenció de l'espectador, que esdevé jugador, en el desenvolupament de l'obra, així com la capacitat de resposta del propi disseny del videojoc davant les seves accions.</p>
@@ -57,8 +55,6 @@
 <p align="justify">La seva seqüela, Alan Wake 2, porta aquesta experimentació encara més lluny. El videojoc aprofundeix en la fusió entre cinema i interactivitat, incorpora seqüències d'imatge real amb els mateixos actors que donen vida als personatges dins del videojoc, directament projectades sobre els escenaris digitals d'aquest últim, fins i tot quan el jugador encara té el control del personatge, també crea un programa de televisió fictici, amb actors reals, i fins i tot introdueix números musicals que trenquen deliberadament les convencions i les expectatives que tenim sobre el videojoc, i que actua com un mecanisme narratiu més.</p>
 
 <p align="justify">En definitiva, Alan Wake és un exemple especialment representatiu de la hibridació descrita per Lev Manovich. No es limita a reunir diferents mitjans en una mateixa obra, sinó que n'integra els llenguatges, les tècniques i les formes narratives fins a fer-los funcionar com una única experiència. El cinema, la televisió, la literatura, la música i el videojoc deixen de ser disciplines independents per esdevenir parts d'un mateix univers expressiu. És precisament aquesta integració, i no la simple suma de mitjans, allò que converteix <strong>Alan Wake</strong> en un cas tan interessant d'hibridació.</p>
-
----
 
 # Conclusions
 
