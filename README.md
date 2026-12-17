@@ -1,5 +1,4 @@
 # Hibridació: The Wake | Assaig sobre dos casos d'hibridació a partir de Lev Manovich
----
 **Autor:** Erik Noé Rubio Fontseca
 ---
 **Assignatura:** Cultura Digital
