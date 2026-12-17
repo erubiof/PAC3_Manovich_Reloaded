@@ -65,7 +65,7 @@ Assaig sobre dos casos d'hibridació a partir de Lev Manovich
 ---
 
 # 4. Bibliografia
-- Manovich, Lev. (2013). El software toma el mando. Editorial UOC.
+- Manovich, Lev. (2013). **El software toma el mando**. Editorial UOC.
 ---
 
 # 5. Ús de la intel·ligència artificial
