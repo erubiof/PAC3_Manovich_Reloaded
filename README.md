@@ -8,7 +8,7 @@
 
 ---
 
-### 1. Pink Floyd: The Wall (1979 – 1982)
+### Pink Floyd: The Wall (1979 – 1982)
 #### La hibridació entre música, cinema, animació i literatura
 <p align="justify"><strong>The Wall</strong> barreja música amb animació i cinema tradicional. Si tenim en compte, també, el llançament original del disc, en tractar-se d'un àlbum conceptual que explica una història, també hauríem de parlar de literatura. Igualment, hauríem de tenir en compte les il·lustracions que acompanyen el llibret en què es presenten les lletres de les cançons. Com que no es tracta simplement d'un recull de diferents mitjans, sinó que els seus llenguatges es recombinen entre ells per donar lloc a una altra cosa, ens trobem davant d'un cas d'hibridació.</p>
 
@@ -35,7 +35,7 @@
 
 ---
 
-### 2. Alan Wake (2010 – 2023)
+### Alan Wake (2010 – 2023)
 #### La hibridació entre videojoc, cine, televisió, animació, música i literatura
 <p align="justify">El videojoc és, en si mateix, un mitjà híbrid. Com el cinema, utilitza imatges en moviment per explicar una història i es val del so i de la música per generar immersió i provocar sensacions en l'espectador. També comparteix amb el setè art la construcció d'escenaris, el disseny del vestuari i la creació d'atmosferes mitjançant la il·luminació, les textures i la composició visual. L'element que el diferencia, però, és la interactivitat: la necessària intervenció de l'espectador, que esdevé jugador, en el desenvolupament de l'obra, així com la capacitat de resposta del propi disseny del videojoc davant les seves accions.</p>
 
@@ -60,15 +60,15 @@
 
 ---
 
-# 3. Conclusions
+# Conclusions
 
 ---
 
-# 4. Bibliografia
+# Bibliografia
 - Manovich, Lev. (2013). **El software toma el mando**. Editorial UOC.
 ---
 
-# 5. Ús de la intel·ligència artificial
+# Ús de la intel·ligència artificial
 
 S'ha utilitzat ChatGPT com a eina de suport durant el desenvolupament d'aquesta activitat. S'ha usat principalment per a la revisió lingüística, la creació de la portada, la resolució de dubtes sobre l'ús de GitHub, sobre l'ús de Markdown, així com per la implementació d'HTML.
 
