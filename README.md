@@ -41,7 +41,7 @@
 #### La hibridació entre videojoc, cine, televisió, animació, música i literatura
 <p align="justify">El videojoc és, en si mateix, un mitjà híbrid. Com el cinema, utilitza imatges en moviment per explicar una història i es val del so i de la música per generar immersió i provocar sensacions en l'espectador. També comparteix amb el setè art la construcció d'escenaris, el disseny del vestuari i la creació d'atmosferes mitjançant la il·luminació, les textures i la composició visual. L'element que el diferencia, però, és la interactivitat: la necessària intervenció de l'espectador, que esdevé jugador, en el desenvolupament de l'obra, així com la capacitat de resposta del propi disseny del videojoc davant les seves accions.</p>
 
-![Alan Wake](Z4vQKEirfbpRYvjkWvea6M.jpg)
+![Alan Wake](imatges/Z4vQKEirfbpRYvjkWvea6M.jpg)
 
 <p align="justify">És per aquest motiu que considero el videojoc una forma d'art total i un dels màxims exponents de la hibridació dels nous mitjans. Per il·lustrar aquesta idea amb un exemple concret, he optat per <strong>Alan Wake</strong>. Remedy Entertainment, el seu estudi desenvolupador, té una trajectòria marcada per la voluntat de fusionar el llenguatge interactiu dels videojocs amb els recursos narratius del cinema i de les sèries de televisió. <strong>Alan Wake</strong> i la seva seqüela representen, probablement, una de les expressions més madures d'aquesta voluntat.</p>
 
